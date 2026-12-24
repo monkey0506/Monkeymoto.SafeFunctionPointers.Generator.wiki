@@ -61,7 +61,7 @@ When specifying the [CallConvManaged](../blob/master/CallConvManaged.cs) calling
 When specifying an unmanaged calling convention, only one of [Cdecl](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.callconvcdecl), [Fastcall](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.callconvfastcall), [Stdcall](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.callconvstdcall), [Swift](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.callconvswift), or [Thiscall](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.callconvthiscall) is allowed. These calling conventions are mutually exclusive. Modifiers such as [SuppressGCTransition](https://learn.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.callconvsuppressgctransition) are still allowed.
 
 ### MMSFP1007_UnknownCallConv
-**Title:** MMSFP1006: Unknown calling convention will be discarded
+**Title:** MMSFP1007: Unknown calling convention will be discarded
 
 **Description:** Unknown calling convention `T` will be discarded
 
